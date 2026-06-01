@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/patient_data.db
+models/*.pkl
